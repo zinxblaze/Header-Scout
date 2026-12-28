@@ -2,6 +2,10 @@
 
 A small command-line inspector for HTTP response headers and redirect chains. It helps site owners and developers spot a few common response-header gaps without pretending to perform a complete penetration test or security audit.
 
+**[Download header-scout for Python (.zip)](https://github.com/zinxblaze/header-scout/archive/refs/heads/main.zip)**
+
+This is a command-line tool. Install Python 3.10 or newer, extract the ZIP and open a terminal in the folder containing `pyproject.toml`. Run the commands below from that folder.
+
 ## Install
 
 Requires Python 3.10 or newer. No third-party runtime packages are required.
